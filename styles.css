@@ -353,3 +353,26 @@ footer{max-width:1400px;margin:120px auto 0;display:flex;justify-content:space-b
 .mcp-row{padding:6px 10px;gap:8px}.mcp-out{font-size:10.5px}
 .vis-shot .shot{aspect-ratio:16/8}
 @media (max-width:1000px){.lab-grid{padding:16px 18px 36px}.lp-vis,.vis-shot .shot{aspect-ratio:16/9}}
+
+/* ===== hero: less whitespace ===== */
+.hero{min-height:0;padding:118px 32px 48px;gap:26px}
+.hero-meta{margin-bottom:0;padding-bottom:18px}
+.hero-title{font-size:clamp(40px,7vw,108px)}
+.scroll-hint{position:static;transform:none;margin:14px auto 0}
+.orb{top:38%}
+@media (max-width:1000px){.hero{padding:96px 18px 36px;gap:20px}.hero-meta{padding-bottom:10px}.orb{top:6%}}
+
+/* ===== stats: compact grid on phones ===== */
+@media (max-width:1000px){
+  .numbers{grid-template-columns:1fr 1fr;gap:1px;border-top:1px solid var(--line)}
+  .numbers div{padding:22px 18px;gap:4px;min-height:0}
+  .numbers b{font-size:40px}
+  .numbers span{font-size:12.5px;line-height:1.35}
+}
+@media (max-width:600px){
+  .numbers{grid-template-columns:1fr 1fr}
+  .numbers div{padding:18px 16px}
+  .numbers b{font-size:36px}
+  .numbers span{font-size:12px}
+  .marquee{padding:12px 0}.marquee-track{font-size:11px;gap:18px}
+}
