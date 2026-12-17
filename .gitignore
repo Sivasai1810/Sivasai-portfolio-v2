@@ -1,0 +1,5 @@
+9LABS/
+.claude/
+node_modules/
+*.log
+cinema/.git.bak/

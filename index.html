@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siva Sai — Backend & AI Engineer who builds digital products</title>
+<meta name="description" content="Nallamalli Siva Sai. Backend-focused software engineer (NIT Durgapur) building AI-powered products, data pipelines and premium websites. Hyderabad, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"></div></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="logo"><span class="logo-mark">S</span><span>siva.sai</span></a>
+  <nav class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#lab">Lab</a>
+    <a href="#stack">Stack</a>
+    <a href="#about">About</a>
+  </nav>
+  <a href="#contact" class="btn btn-sm">Let's talk <span class="arrow">→</span></a>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="orb" aria-hidden="true"><i class="orb-ring"></i><i class="orb-spark">✦</i></div>
+  <div class="hero-meta">
+    <span class="pill"><span class="dot live"></span> Available immediately · Hyderabad, IN</span>
+  </div>
+  <h1 class="hero-title">
+    <span class="line"><span class="word">I build</span> <span class="word serif">digital products</span></span>
+    <span class="line"><span class="word">that turn ideas</span></span>
+    <span class="line"><span class="word">into</span> <span class="word serif">reality.</span></span>
+  </h1>
+  <div class="hero-bottom">
+    <p class="hero-sub">Nallamalli Siva Sai — backend & AI engineer from NIT Durgapur. I've shipped a live fintech data platform at AI4Invest, five freelance websites for Indian businesses. Fast, considered, and built to convert.</p>
+    <div class="hero-cta">
+      <a href="#work" class="btn btn-primary">See the work</a>
+      <a href="assets/Nallamalli_Siva_Sai_CV.pdf" class="btn btn-ghost" download>Download CV ↓</a>
+    </div>
+  </div>
+  <div class="hero-term" aria-hidden="true">
+    <div class="term-bar"><i></i><i></i><i></i><span>siva@hyderabad ~ portfolio</span></div>
+    <pre class="term-body"><span class="term-line">$ <span id="typed"></span><span class="caret">▍</span></span></pre>
+  </div>
+  <div class="scroll-hint"><span></span>scroll</div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i><span>React</span><i>✦</i><span>AWS</span><i>✦</i><span>LangChain</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Redis</span><i>✦</i><span>Docker</span><i>✦</i><span>Python</span><i>✦</i><span>GSAP</span><i>✦</i><span>Tailwind</span><i>✦</i><span>MCP</span><i>✦</i>
+    <span>Next.js</span><i>✦</i><span>Node.js</span><i>✦</i><span>React</span><i>✦</i><span>AWS</span><i>✦</i><span>LangChain</span><i>✦</i><span>MongoDB</span><i>✦</i><span>Redis</span><i>✦</i><span>Docker</span><i>✦</i><span>Python</span><i>✦</i><span>GSAP</span><i>✦</i><span>Tailwind</span><i>✦</i><span>MCP</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ NUMBERS ============ -->
+<section class="numbers reveal">
+  <div><b data-count="6">0</b><span>live websites shipped</span></div>
+  <div><b data-count="8">0</b><span>months in production backend</span></div>
+  <div><b data-count="14000">0</b><span>products indexed on one storefront I built</span></div>
+  <div><b data-count="3">0</b><span>AI side projects shipped</span></div>
+</section>
+
+<!-- ============ FEATURED WORK ============ -->
+<section class="work" id="work">
+  <div class="section-head reveal">
+    <span class="eyebrow">01 — Selected freelance work</span>
+    <h2>Three sites I'd put <em>in front of anyone.</em></h2>
+    <p>Each one is live and built end to end: design, frontend, backend, deployment. Hover any preview to scroll the full page.</p>
+  </div>
+
+  <article class="case reveal" data-theme="orange">
+    <div class="case-media tilt scroller">
+      <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>ai4invest.in</span></div><div class="shot"><img src="assets/shots/ai4invest-full.jpg" alt="AI4Invest homepage" loading="lazy" decoding="async"></div></div>
+      <div class="phone"><img src="assets/shots/ai4invest-m.jpg" alt="AI4Invest on mobile" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="case-body">
+      <span class="case-index">01</span>
+      <h3>AI4Invest</h3>
+      <p class="case-tag">Fintech · AI research platform · Web + Backend</p>
+      <p>A pre-market research desk for NIFTY and BANK NIFTY traders. I built the data engine behind it: scheduled Node.js jobs pulling live options data, AWS EventBridge triggers, a Redis minute-level snapshot store, and LLM services that turn open-interest trends into plain-language briefs — plus the web platform traders read them on.</p>
+      <ul class="chips"><li>Node.js</li><li>AWS EventBridge</li><li>Redis</li><li>MongoDB</li><li>LLM / MCP</li><li>Docker · CI/CD</li></ul>
+      <a class="link" href="https://www.ai4invest.in" target="_blank" rel="noopener">Visit live site <span class="arrow">↗</span></a>
+    </div>
+  </article>
+
+  <article class="case case-flip reveal" data-theme="yellow">
+    <div class="case-media tilt scroller">
+      <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>triggi.in</span></div><div class="shot"><img src="assets/shots/triggi-full.jpg" alt="Triggi homepage" loading="lazy" decoding="async"></div></div>
+      <div class="phone"><img src="assets/shots/triggi-m.jpg" alt="Triggi on mobile" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="case-body">
+      <span class="case-index">02</span>
+      <h3>Triggi</h3>
+      <p class="case-tag">E-commerce · 14,000+ SKUs · AI part search</p>
+      <p>Bike and scooter spare parts, delivered across India. A full storefront with part search by name or number, an "Ask AI" assistant that accepts voice, text or a photo of the part, on-device RC scanning, partner onboarding, order tracking and refundable-deposit enquiries.</p>
+      <ul class="chips"><li>Next.js</li><li>Node.js</li><li>Vision + LLM</li><li>Payments</li><li>Order tracking</li></ul>
+      <a class="link" href="https://triggi.in/" target="_blank" rel="noopener">Visit live site <span class="arrow">↗</span></a>
+    </div>
+  </article>
+
+  <article class="case reveal" data-theme="green">
+    <div class="case-media tilt scroller">
+      <div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>trrical.com</span></div><div class="shot"><img src="assets/shots/tricaal-full.jpg" alt="Tricaal homepage" loading="lazy" decoding="async"></div></div>
+      <div class="phone"><img src="assets/shots/tricaal-m.jpg" alt="Tricaal on mobile" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="case-body">
+      <span class="case-index">03</span>
+      <h3>Tricaal</h3>
+      <p class="case-tag">AI automation agency · WhatsApp + Voice agents</p>
+      <p>"Your business. On autopilot." A site that doesn't just describe automation — it demonstrates it, with an interactive workflow player that walks a WhatsApp booking from message to confirmed appointment. Clean, fast, and designed to book demos.</p>
+      <ul class="chips"><li>React</li><li>Motion design</li><li>Interactive demo</li><li>WhatsApp API</li></ul>
+      <a class="link" href="https://www.trrical.com/" target="_blank" rel="noopener">Visit live site <span class="arrow">↗</span></a>
+    </div>
+  </article>
+
+  <div class="more-work reveal">
+    <span class="eyebrow">More freelance work</span>
+    <div class="more-grid">
+      <a class="mini scroller" href="https://hicpl.com/" target="_blank" rel="noopener">
+        <div class="shot mini-shot"><img src="assets/shots/helix-full.jpg" alt="Helix Group website" loading="lazy" decoding="async"></div>
+        <div><b>Helix Group</b><span>Real-estate development consulting · corporate site with a 4-phase framework, stats and lead capture</span><em>hicpl.com ↗</em></div>
+      </a>
+      <a class="mini scroller" href="https://bynd-final.vercel.app/" target="_blank" rel="noopener">
+        <div class="shot mini-shot"><img src="assets/shots/bynd-full.jpg" alt="BYND website" loading="lazy" decoding="async"></div>
+        <div><b>BYND</b><span>SaaS for designers: tracked links, view analytics, engagement scores, pricing and auth</span><em>bynd-final.vercel.app ↗</em></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAB / PERSONAL ============ -->
+<section class="lab" id="lab">
+  <div class="section-head reveal">
+    <span class="eyebrow">02 — The lab · personal projects</span>
+    <h2>Things I built because <em>I wanted them to exist.</em></h2>
+    <p>AI tooling and product experiments built on my own time. Hover each card.</p>
+  </div>
+
+  <div class="lab-grid">
+
+    <article class="lp reveal">
+      <div class="lp-vis vis-router" aria-hidden="true">
+        <div class="rq">"refactor this function"</div>
+        <div class="rnode"><span>classifier</span><i></i></div>
+        <div class="rout">
+          <b class="on">qwen2.5-coder <em>code</em></b>
+          <b>llama3.1 <em>research</em></b>
+          <b>mistral <em>writing</em></b>
+        </div>
+      </div>
+      <div class="lp-body">
+        <div class="lp-top"><span class="lp-num">01</span><span class="lp-meta">Python · React · WebSockets · Ollama</span></div>
+        <h4>AI Auto-Router</h4>
+        <p>Classifies every request as coding, research or writing and routes it to the best open-source model on Ollama. Streams tokens to React over WebSockets with reconnection, and logs why each model was chosen.</p>
+        <div class="lp-foot"><ul class="chips"><li>Routing</li><li>Streaming</li><li>Observability</li></ul><a class="lp-link" href="https://github.com/" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="lp reveal">
+      <div class="lp-vis vis-mail" aria-hidden="true">
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mwin">
+          <div class="mhead"><span>To</span> priya@vendor.co <em>Draft · AI</em></div>
+          <b>Invoice approved — thank you!</b>
+          <p>Hi Priya, quick note to confirm invoice #2231 is approved and queued for payment this week. Appreciate the fast turnaround…</p>
+          <span class="msend">Send</span>
+        </div>
+      </div>
+      <div class="lp-body">
+        <div class="lp-top"><span class="lp-num">02</span><span class="lp-meta">React · Node.js · LangChain · Firebase</span></div>
+        <h4>PolyMail</h4>
+        <p>Say what you want to tell someone and get a finished email. LangChain drafts it, voice-to-text takes the prompt, OAuth2 signs you in, and Nodemailer sends it from a Node.js backend.</p>
+        <div class="lp-foot"><ul class="chips"><li>Voice input</li><li>OAuth2</li><li>Drafting</li></ul><a class="lp-link" href="https://github.com/" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>
+
+    <article class="lp reveal">
+      <div class="lp-vis vis-mcp" aria-hidden="true">
+        <div class="mcp-row"><i class="ok"></i><span>tool</span><b>run_colab_notebook</b><em>1.2s</em></div>
+        <div class="mcp-row"><i class="ok"></i><span>tool</span><b>fetch_oi_snapshot</b><em>0.4s</em></div>
+        <div class="mcp-row"><i class="live"></i><span>llm</span><b>summarise_trend</b><em>streaming</em></div>
+        <div class="mcp-out">NIFTY call OI building at 24,500 · put writers defending 24,200 · bias mildly bullish into expiry…<span class="cur">▍</span></div>
+      </div>
+      <div class="lp-body">
+        <div class="lp-top"><span class="lp-num">03</span><span class="lp-meta">MCP · LangGraph · Google Colab</span></div>
+        <h4>MCP server for market research</h4>
+        <p>Built at AI4Invest: a Model Context Protocol server that lets LLM agents call Google Colab notebooks and market-data tools directly, so analysis and the plain-language summary happen in one loop.</p>
+        <div class="lp-foot"><ul class="chips"><li>Agents</li><li>Tool calling</li><li>Production</li></ul><span class="lp-link muted">Internal</span></div>
+      </div>
+    </article>
+
+    <article class="lp scroller reveal">
+      <a class="lp-vis vis-shot" href="cinema/index.html" target="_blank" rel="noopener"><div class="shot"><img src="assets/shots/cinema-full.jpg" alt="Lumière Cinemas booking demo" loading="lazy" decoding="async"></div></a>
+      <div class="lp-body">
+        <div class="lp-top"><span class="lp-num">04</span><span class="lp-meta">HTML · CSS · Vanilla JS</span></div>
+        <h4>Lumière Cinemas</h4>
+        <p>A full cinema booking experience with no framework: IMAX, 3D and standard screenings, trailer previews, a live seat map with real-time availability, a ticket cart and confirmation.</p>
+        <div class="lp-foot"><ul class="chips"><li>Seat map</li><li>State machine</li><li>Live demo</li></ul><a class="lp-link" href="cinema/index.html" target="_blank" rel="noopener">Open demo ↗</a></div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ STACK ============ -->
+<section class="stack" id="stack">
+  <div class="section-head reveal">
+    <span class="eyebrow">03 — Stack</span>
+    <h2>Full stack, <em>genuinely.</em></h2>
+  </div>
+  <div class="stack-grid reveal">
+    <div><h5>Frontend</h5><p>Next.js, React, Tailwind, GSAP, Framer Motion, Lenis, WebSockets, accessibility-first HTML</p></div>
+    <div><h5>Backend</h5><p>Node.js, Express, Python, REST APIs, Webhooks, JWT / OAuth2, event-driven jobs</p></div>
+    <div><h5>Data</h5><p>MongoDB, MySQL, SQL, Redis time-series snapshots, validation & normalization pipelines</p></div>
+    <div><h5>Cloud & DevOps</h5><p>AWS (EC2, EventBridge), Docker, GitHub Actions CI/CD, Linux, Vercel</p></div>
+    <div><h5>AI</h5><p>LLM APIs, LangChain, LangGraph, RAG, prompt engineering, Model Context Protocol</p></div>
+    <div><h5>Craft</h5><p>Design systems, motion, conversion copy, performance budgets, SEO</p></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about-inner reveal">
+    <div class="about-text">
+      <span class="eyebrow">04 — About</span>
+      <h2>Engineer first. <em>Designer by obsession.</em></h2>
+      <p>I'm Siva — B.Tech in Electronics & Communication from <b>NIT Durgapur</b> (2026), NTSE scholar, backend developer intern at AI4Invest for eight months where I shipped production data pipelines on AWS.</p>
+      <p>Somewhere along the way I fell for the other half of the craft: typography, motion, the feeling a page gives you in the first second. So now I do both. The backend keeps the site honest; the frontend makes people stay.</p>
+      <p>For a client, that means a website that feels as considered as their own work — and quietly brings in business while they get on with it.</p>
+    </div>
+    <div class="about-card">
+      <div class="about-row"><span>Based</span><b>Hyderabad, India</b></div>
+      <div class="about-row"><span>Education</span><b>NIT Durgapur, B.Tech ECE '26</b></div>
+      <div class="about-row"><span>Experience</span><b>Backend Dev Intern, AI4Invest</b></div>
+      <div class="about-row"><span>Focus</span><b>Backend · AI · Premium web</b></div>
+      <div class="about-row"><span>Achievements</span><b>NTSE qualified · JEE Main AIR 11,473</b></div>
+      <div class="about-row"><span>Status</span><b><span class="dot live"></span> Available immediately</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-inner reveal">
+    <span class="eyebrow">05 — Contact</span>
+    <h2>Let's make <em>something</em> people remember.</h2>
+    <div class="contact-links">
+      <a href="mailto:nsivasai88@gmail.com" class="contact-big">nsivasai88@gmail.com</a>
+      <div class="contact-row">
+        <a href="tel:+918096008224">+91 80960 08224</a>
+        <a href="https://wa.me/918096008224?text=Hi%20Siva%2C%20saw%20your%20portfolio" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://github.com/Sivasai1810" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="assets/Nallamalli_Siva_Sai_CV.pdf" download>CV (PDF)</a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <span>© 2026 Nallamalli Siva Sai</span>
+    <span>Designed & built by hand · no templates</span>
+    <span class="time" id="time"></span>
+  </footer>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
