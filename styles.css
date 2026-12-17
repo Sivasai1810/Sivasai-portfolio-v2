@@ -406,14 +406,3 @@ footer{margin-top:70px}
 .marquee-track{will-change:transform}
 .work,.lab,.stack,.about,.contact{content-visibility:auto;contain-intrinsic-size:1px 900px}
 .hero-title .word{will-change:transform}
-
-/* ===== bold, memorable headings ===== */
-.hero-title{font-weight:800;letter-spacing:-.035em;line-height:.98}
-.hero-title .serif{font-weight:700;font-style:italic}
-h2{font-weight:700;letter-spacing:-.03em}
-h2 em{font-weight:700}
-.case h3{font-weight:700;letter-spacing:-.025em}
-.lp h4{font-weight:700}
-.numbers b{font-weight:700}
-.stack-grid h5{font-weight:700}
-.mini b{font-weight:700}
