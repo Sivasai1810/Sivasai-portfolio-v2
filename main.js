@@ -8,14 +8,14 @@ document.querySelectorAll('a,button,.tilt').forEach(el=>{el.addEventListener('mo
 // ===== background: drifting constellation that follows the mouse =====
 const c=document.getElementById('bg'),ctx=c.getContext('2d');let W,H,pts=[];const cs=getComputedStyle(document.documentElement),DOT=(cs.getPropertyValue('--dot')||'rgba(255,75,43,.7)').trim(),LINE=(cs.getPropertyValue('--lineRGB')||'15,92,90').trim();
 function size(){const dprS=Math.min(devicePixelRatio,1.5);W=c.width=innerWidth*dprS;H=c.height=innerHeight*dprS;c.style.width=innerWidth+'px';c.style.height=innerHeight+'px';
-  pts=Array.from({length:Math.min(90,Math.floor(innerWidth/16))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
+  pts=Array.from({length:Math.min(55,Math.floor(innerWidth/26))},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
 const LITE=!matchMedia('(hover:hover)').matches||innerWidth<1000||matchMedia('(prefers-reduced-motion:reduce)').matches;
 if(!LITE){size();addEventListener('resize',size,{passive:true});}
-(function draw(){if(LITE||document.hidden){return setTimeout(()=>requestAnimationFrame(draw),500)}ctx.clearRect(0,0,W,H);const dpr=Math.min(devicePixelRatio,1.5),mX=mx*dpr,mY=my*dpr;
+let lastT=0;(function draw(t){if(LITE||document.hidden){return setTimeout(()=>requestAnimationFrame(draw),500)}if(t&&t-lastT<32){return requestAnimationFrame(draw)}lastT=t||0;ctx.clearRect(0,0,W,H);const dpr=Math.min(devicePixelRatio,1.5),mX=mx*dpr,mY=my*dpr;
   for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
     const d=Math.hypot(p.x-mX,p.y-mY);if(d<220*dpr){p.x+=(p.x-mX)/d*.6;p.y+=(p.y-mY)/d*.6}}
   for(let i=0;i<pts.length;i++){const a=pts[i];ctx.fillStyle=DOT;ctx.fillRect(a.x,a.y,1.5*dpr,1.5*dpr);
-    for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<140*dpr){ctx.strokeStyle=`rgba(${LINE},${(1-d/(140*dpr))*.14})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}}
+    for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<120*dpr){ctx.strokeStyle=`rgba(${LINE},${(1-d/(120*dpr))*.14})`;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}}
   requestAnimationFrame(draw)})();
 
 // ===== typing terminal =====

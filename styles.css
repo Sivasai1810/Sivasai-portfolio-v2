@@ -376,3 +376,33 @@ footer{max-width:1400px;margin:120px auto 0;display:flex;justify-content:space-b
   .numbers span{font-size:12px}
   .marquee{padding:12px 0}.marquee-track{font-size:11px;gap:18px}
 }
+
+/* ===== tighter rhythm ===== */
+.section-head{padding:72px 32px 36px}
+.case{padding:28px 32px}
+.more-work{padding:40px 32px 20px}
+.lab-grid{padding:10px 32px 30px}
+.about-inner{padding:80px 32px 40px}
+.contact{padding:90px 32px 32px;margin-top:40px}
+footer{margin-top:70px}
+.numbers div{padding:36px 32px}
+.phone{bottom:-16px}
+@media (max-width:1000px){
+  .section-head{padding:48px 18px 24px}
+  .case{padding:18px 18px 34px;gap:26px}
+  .more-work{padding:16px 18px 10px}
+  .more-grid{gap:14px}
+  .lab-grid{padding:6px 18px 24px;gap:14px}
+  .about-inner{padding:56px 18px 24px;gap:24px}
+  .contact{padding:64px 18px 24px;margin-top:20px}
+  footer{margin-top:48px}
+}
+
+/* ===== smoothness ===== */
+.grain{animation:none;opacity:.04}
+.reveal{will-change:opacity,transform;transition-duration:.7s}
+.reveal.in{will-change:auto}
+.shot img,.browser,.phone{backface-visibility:hidden;transform:translateZ(0)}
+.marquee-track{will-change:transform}
+.work,.lab,.stack,.about,.contact{content-visibility:auto;contain-intrinsic-size:1px 900px}
+.hero-title .word{will-change:transform}
